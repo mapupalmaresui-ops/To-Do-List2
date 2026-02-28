@@ -1,0 +1,22 @@
+{
+  "name": "To Do List ",
+  "short_name": "To Do",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "theme_color": "#2D3436",
+  "background_color": "#FDFCF0",
+  "icons": [
+    {
+      "src": "icon192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
